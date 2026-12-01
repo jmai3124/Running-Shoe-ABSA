@@ -1,0 +1,9 @@
+pandas
+spacy
+scikit-learn
+transformers
+datasets
+torch
+langdetect
+matplotlib
+jupyter
