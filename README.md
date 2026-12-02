@@ -14,17 +14,30 @@ Raw data is **not** stored in this repo because the files are too large. To recr
 - SemEval-2014 Task 4: https://alt.qcri.org/semeval2014/task4/
 - Hu & Liu Opinion Lexicon: https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html
 
-Put the downloaded files in the `data/` folder.
+`01_get_data` **streams** the Amazon files from Hugging Face line by line (no full download needed) and saves only the running shoe products and reviews to `data/`.
 
 ## Project structure
 ```
 data/        downloaded and generated data (not uploaded to GitHub)
-notebooks/   01_get_data, 02_clean, 03_labels, 04_models, 05_evaluate
+notebooks/
+  01_get_data       stream Amazon data and filter to running shoes
+  02_clean          clean review text (HTML, short reviews, duplicates, non-English)
+  02b_sentences     split reviews into sentences (spaCy) and find common nouns for the ontology
+  03_labels         hand-labeled test set and weak labels
+  04_models         lexicon, TF-IDF, BERT, and zero-shot LLM models
+  05_evaluate       metrics, error analysis, and per-shoe summaries
 results/     tables and charts
 ```
 
 ## Setup
-1. Install Python 3.11 or 3.12.
-2. Create a virtual environment and install the libraries: `pip install -r requirements.txt`
-3. Download the spaCy English model: `python -m spacy download en_core_web_sm`
+Built and tested with **Python 3.14** on macOS.
+
+1. Install Python 3.14.
+2. From the project folder, create a virtual environment and install the libraries:
+   ```
+   python3 -m venv .venv
+   .venv/bin/python -m pip install --upgrade pip
+   .venv/bin/python -m pip install ipykernel -r requirements.txt
+   ```
+3. Download the spaCy English model: `.venv/bin/python -m spacy download en_core_web_sm`
 4. Run the notebooks in order.
