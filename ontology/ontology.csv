@@ -1,0 +1,401 @@
+﻿word,count,type,aspect
+shoes,5903,noun,
+shoe,3793,noun,
+size,1791,noun,fit
+feet,1573,noun,
+pair,1520,noun,
+support,1030,noun,cushioning
+foot,758,noun,
+price,755,noun,price
+fit,643,noun,fit
+day,637,noun,
+time,625,noun,
+color,543,noun,
+toe,515,noun,fit
+quality,512,noun,durability
+running,498,noun,stability
+sneakers,466,noun,
+years,437,noun,durability
+box,411,noun,fit
+bit,356,noun,
+comfort,339,noun,cushioning
+months,327,noun,durability
+miles,324,noun,durability
+brand,313,noun,
+weight,308,noun,weight
+work,303,noun,
+heel,301,noun,fit
+product,291,noun,
+colors,278,noun,
+style,276,noun,
+pain,269,noun,cushioning
+lot,267,noun,
+son,263,noun,
+year,243,noun,
+toes,241,noun,fit
+laces,240,noun,
+pairs,221,noun,
+sole,220,noun,cushioning
+cushion,215,noun,cushioning
+way,214,noun,
+half,214,noun,
+trail,214,noun,durability
+width,211,noun,fit
+sneaker,202,noun,
+money,201,noun,price
+walking,186,noun,stability
+week,183,noun,
+wear,179,noun,durability
+days,175,noun,
+gym,167,noun,
+cushioning,165,noun,cushioning
+arch,161,noun,stability
+model,158,noun,
+soles,157,noun,cushioning
+use,152,noun,
+socks,151,noun,stability
+hours,151,noun,stability
+purchase,150,noun,price
+problem,147,noun,
+daughter,143,noun,
+material,138,noun,fit
+room,137,noun,fit
+reviews,137,noun,
+ones,136,noun,
+husband,133,noun,
+look,132,noun,
+design,132,noun,
+store,129,noun,
+ankle,127,noun,stability
+hiking,127,noun,durability
+weeks,126,noun,
+times,126,noun,
+asics,125,noun,
+runner,123,noun,
+love,123,noun,
+light,123,noun,weight
+month,123,noun,
+issue,120,noun,
+area,112,noun,fit
+compliments,112,noun,
+issues,110,noun,
+order,109,noun,
+runs,109,noun,durability
+thing,108,noun,
+value,108,noun,price
+run,108,noun,durability
+tongue,107,noun,fit
+fits,106,noun,fit
+couple,104,noun,
+tennis,101,noun,durability
+brands,98,noun,
+end,97,noun,
+people,95,noun,
+insoles,93,noun,cushioning
+version,93,noun,
+stars,92,noun,
+sizes,89,noun,
+balance,89,noun,stability
+women,88,noun,
+stability,87,noun,stability
+insole,86,noun,cushioning
+snug,85,noun,fit
+arches,84,noun,cushioning
+wife,84,noun,
+problems,83,noun,
+lots,82,noun,
+workout,82,noun,weight
+fan,81,noun,
+gift,79,noun,
+traction,78,noun,grip
+trails,78,noun,durability
+review,77,noun,
+tread,77,noun,durability
+shipping,74,noun,
+type,73,noun,
+fasciitis,71,noun,cushioning
+padding,70,noun,cushioning
+training,70,noun,weight
+mile,69,noun,durability
+mesh,68,noun,fit
+deal,68,noun,
+fabric,67,noun,fit
+grip,67,noun,grip
+blisters,66,noun,fit
+feel,66,noun,
+water,66,noun,durability
+hour,66,noun,
+distance,65,noun,durability
+rubber,65,noun,
+holes,65,noun,durability
+kids,64,noun,
+road,64,noun,durability
+sizing,64,noun,fit
+picture,64,noun,
+foam,63,noun,cushioning
+drop,63,noun,stability
+runners,62,noun,durability
+durability,62,noun,durability
+inserts,62,noun,cushioning
+experience,61,noun,
+men,61,noun,
+job,61,noun,
+air,60,noun,
+walk,60,noun,
+break,59,noun,durability
+plantar,59,noun,
+things,58,noun,
+shape,58,noun,fit
+reason,58,noun,
+length,58,noun,fit
+return,58,noun,
+heels,57,noun,
+plenty,56,noun,
+house,56,noun,
+person,54,noun,
+lace,54,noun,
+line,54,noun,
+complaint,53,noun,
+life,53,noun,
+buy,52,noun,
+knee,52,noun,
+summer,52,noun,
+orthotics,51,noun,
+knees,50,noun,
+difference,49,noun,
+item,49,noun,
+point,49,noun,
+walks,47,noun,
+today,47,noun,
+legs,47,noun,
+boots,46,noun,
+marathon,46,noun,
+sock,46,noun,
+delivery,45,noun,
+school,45,noun,
+sale,45,noun,price
+glove,44,noun,
+sides,44,noun,
+roomy,44,noun,fit
+ball,44,noun,
+dirt,43,noun,
+choice,43,noun,
+looking,42,noun,
+service,41,noun,
+treadmill,41,noun,
+rocks,41,noun,
+adidas,40,noun,
+exercise,40,noun,
+star,40,noun,
+ground,40,noun,
+friend,39,noun,
+expectations,39,noun,
+past,39,noun,
+complaints,39,noun,
+cloud,38,noun,cushioning
+cost,38,noun,price
+hole,38,noun,durability
+place,37,noun,
+fact,37,noun,
+lightweight,37,noun,weight
+models,37,noun,
+running shoes,228,phrase,
+toe box,208,phrase,fit
+new balance,110,phrase,
+running shoe,109,phrase,
+half size,86,phrase,fit
+tennis shoes,48,phrase,
+toe area,43,phrase,fit
+great shoe,40,phrase,
+plantar fasciitis,39,phrase,cushioning
+walking shoes,37,phrase,
+new balance shoes,34,phrase,
+foot pain,34,phrase,cushioning
+shoe size,32,phrase,fit
+work shoes,31,phrase,
+asics shoes,31,phrase,
+saucony shoes,27,phrase,
+quality shoe,27,phrase,
+great shoes,26,phrase,
+trail shoe,26,phrase,
+walking shoe,25,phrase,
+shin splints,22,phrase,cushioning
+toe room,22,phrase,fit
+shoe laces,21,phrase,
+gym shoes,21,phrase,
+arch support,21,phrase,cushioning
+tennis shoe,20,phrase,
+gel nimbus,20,phrase,
+workout shoes,20,phrase,
+brooks shoes,19,phrase,
+hiking shoes,19,phrase,durability
+half marathon,17,phrase,durability
+price point,17,phrase,price
+nb shoes,16,phrase,
+awesome shoe,15,phrase,
+year son,15,phrase,
+water shoes,15,phrase,
+shoe store,14,phrase,
+altra shoes,14,phrase,
+adidas shoes,14,phrase,
+knee pain,13,phrase,cushioning
+hour shifts,13,phrase,durability
+trail shoes,13,phrase,durability
+quality shoes,13,phrase,
+size shoes,12,phrase,
+christmas gift,12,phrase,
+memory foam,12,phrase,cushioning
+good shoe,12,phrase,
+ankle support,12,phrase,stability
+size shoe,11,phrase,
+women size,11,phrase,
+salomon shoes,11,phrase,
+balance shoes,11,phrase,stability
+men shoes,11,phrase,
+new balance shoe,11,phrase,
+nike shoes,10,phrase,
+nice shoe,10,phrase,
+tough mudder,10,phrase,durability
+heel pain,10,phrase,cushioning
+color options,10,phrase,
+workout shoe,10,phrase,durability
+color scheme,10,phrase,
+gel kayano,10,phrase,
+hiking shoe,10,phrase,durability
+couple weeks,10,phrase,
+heel area,9,phrase,fit
+foot problems,9,phrase,cushioning
+love love,9,phrase,
+great fit,9,phrase,fit
+trail runners,9,phrase,durability
+weight lifting,9,phrase,durability
+love asics,9,phrase,
+foot issues,9,phrase,cushioning
+barefoot shoes,9,phrase,fit
+heel cup,9,phrase,fit
+trail runner,9,phrase,durability
+brooks ghost,9,phrase,
+shoe horn,9,phrase,fit
+velcro strap,9,phrase,
+hiking boots,9,phrase,durability
+women shoes,8,phrase,
+customer service,8,phrase,
+bit snug,8,phrase,fit
+trail running shoes,8,phrase,durability
+price tag,8,phrase,price
+shoe strings,8,phrase,
+adidas sneakers,8,phrase,
+couple months,8,phrase,
+wiggle room,8,phrase,fit
+order size,8,phrase,
+asics shoe,8,phrase,
+great product,8,phrase,
+wave rider,8,phrase,
+feet problems,8,phrase,cushioning
+weight shoes,7,phrase,stability
+perfect fit,7,phrase,fit
+shoe box,7,phrase,fit
+work shoe,7,phrase,durability
+arch supports,7,phrase,cushioning
+great value,7,phrase,price
+heel support,7,phrase,cushioning
+great,3179,adjective,
+comfortable,3018,adjective,cushioning
+good,1857,adjective,
+nice,746,adjective,
+wide,625,adjective,fit
+small,623,adjective,fit
+little,615,adjective,fit
+perfect,588,adjective,
+light,584,adjective,weight
+fit,533,adjective,fit
+new,417,adjective,
+narrow,407,adjective,fit
+best,402,adjective,
+big,392,adjective,fit
+TRUE,286,adjective,
+different,276,adjective,
+happy,275,adjective,
+cute,273,adjective,
+lightweight,264,adjective,weight
+better,259,adjective,
+long,255,adjective,fit
+tight,242,adjective,fit
+old,241,adjective,
+right,238,adjective,
+second,234,adjective,
+arch,234,adjective,cushioning
+excellent,225,adjective,
+high,220,adjective,fit
+comfy,220,adjective,fit
+larger,200,adjective,fit
+sure,190,adjective,
+worth,187,adjective,
+amazing,178,adjective,
+awesome,177,adjective,
+hard,177,adjective,cushioning
+bad,175,adjective,
+favorite,171,adjective,
+easy,156,adjective,
+smaller,156,adjective,fit
+durable,155,adjective,durability
+fine,146,adjective,
+supportive,145,adjective,stability
+large,136,adjective,fit
+uncomfortable,136,adjective,fit
+flat,135,adjective,fit
+bigger,129,adjective,fit
+disappointed,126,adjective,
+normal,118,adjective,
+previous,117,adjective,
+black,116,adjective,
+short,115,adjective,fit
+super,115,adjective,
+cheap,114,adjective,price
+wrong,111,adjective,
+extra,106,adjective,
+wider,105,adjective,fit
+soft,104,adjective,fit
+stylish,102,adjective,
+casual,101,adjective,
+athletic,100,adjective,
+cool,99,adjective,
+able,94,adjective,
+poor,94,adjective,
+heavy,88,adjective,weight
+regular,85,adjective,
+sole,83,adjective,cushioning
+breathable,79,adjective,fit
+everyday,78,adjective,durability
+thin,76,adjective,cushioning
+daily,75,adjective,durability
+white,75,adjective,
+glad,73,adjective,
+left,71,adjective,
+beautiful,71,adjective,
+low,71,adjective,fit
+pleased,71,adjective,
+usual,68,adjective,
+decent,67,adjective,
+wet,65,adjective,stability
+fast,64,adjective,durability
+fantastic,64,adjective,
+expensive,63,adjective,price
+bright,60,adjective,
+quick,58,adjective,
+blue,57,adjective,
+neutral,56,adjective,
+wonderful,56,adjective,
+satisfied,55,adjective,
+sturdy,55,adjective,stability
+half,54,adjective,
+solid,54,adjective,
+older,53,adjective,
+thick,51,adjective,cushioning
+huge,50,adjective,fit
+stiff,50,adjective,fit
+exact,50,adjective,
+real,50,adjective,
+fitting,50,adjective,fit
+particular,49,adjective,
+loose,48,adjective,fit
