@@ -4,13 +4,13 @@ shoe,3793,noun,
 size,1791,noun,fit
 feet,1573,noun,
 pair,1520,noun,
-support,1030,noun,cushioning
+support,1030,noun,stability
 foot,758,noun,
 price,755,noun,price
 fit,643,noun,fit
 day,637,noun,
 time,625,noun,
-color,543,noun,
+color,543,noun,appearance
 toe,515,noun,fit
 quality,512,noun,durability
 running,498,noun,stability
@@ -26,14 +26,14 @@ weight,308,noun,weight
 work,303,noun,
 heel,301,noun,fit
 product,291,noun,
-colors,278,noun,
-style,276,noun,
+colors,278,noun,appearance
+style,276,noun,appearance
 pain,269,noun,cushioning
 lot,267,noun,
 son,263,noun,
 year,243,noun,
 toes,241,noun,fit
-laces,240,noun,
+laces,240,noun,appearance
 pairs,221,noun,
 sole,220,noun,cushioning
 cushion,215,noun,cushioning
@@ -50,7 +50,7 @@ days,175,noun,
 gym,167,noun,
 cushioning,165,noun,cushioning
 arch,161,noun,stability
-model,158,noun,
+model,158,noun,appearance
 soles,157,noun,cushioning
 use,152,noun,
 socks,151,noun,stability
@@ -58,16 +58,16 @@ hours,151,noun,stability
 purchase,150,noun,price
 problem,147,noun,
 daughter,143,noun,
-material,138,noun,fit
+material,138,noun,appearance
 room,137,noun,fit
 reviews,137,noun,
 ones,136,noun,
 husband,133,noun,
-look,132,noun,
-design,132,noun,
+look,132,noun,appearance
+design,132,noun,appearance
 store,129,noun,
 ankle,127,noun,stability
-hiking,127,noun,durability
+hiking,127,noun,
 weeks,126,noun,
 times,126,noun,
 asics,125,noun,
@@ -77,24 +77,24 @@ light,123,noun,weight
 month,123,noun,
 issue,120,noun,
 area,112,noun,fit
-compliments,112,noun,
+compliments,112,noun,appearance
 issues,110,noun,
 order,109,noun,
-runs,109,noun,durability
+runs,109,noun,
 thing,108,noun,
 value,108,noun,price
-run,108,noun,durability
+run,108,noun,
 tongue,107,noun,fit
 fits,106,noun,fit
 couple,104,noun,
-tennis,101,noun,durability
+tennis,101,noun,
 brands,98,noun,
 end,97,noun,
 people,95,noun,
 insoles,93,noun,cushioning
 version,93,noun,
 stars,92,noun,
-sizes,89,noun,
+sizes,89,noun,fit
 balance,89,noun,stability
 women,88,noun,
 stability,87,noun,stability
@@ -116,13 +116,13 @@ type,73,noun,
 fasciitis,71,noun,cushioning
 padding,70,noun,cushioning
 training,70,noun,weight
-mile,69,noun,durability
-mesh,68,noun,fit
+mile,69,noun,
+mesh,68,noun,appearance
 deal,68,noun,
-fabric,67,noun,fit
+fabric,67,noun,appearance
 grip,67,noun,grip
 blisters,66,noun,fit
-feel,66,noun,
+feel,66,noun,cushioning
 water,66,noun,durability
 hour,66,noun,
 distance,65,noun,durability
@@ -134,7 +134,7 @@ sizing,64,noun,fit
 picture,64,noun,
 foam,63,noun,cushioning
 drop,63,noun,stability
-runners,62,noun,durability
+runners,62,noun,
 durability,62,noun,durability
 inserts,62,noun,cushioning
 experience,61,noun,
@@ -143,17 +143,17 @@ job,61,noun,
 air,60,noun,
 walk,60,noun,
 break,59,noun,durability
-plantar,59,noun,
+plantar,59,noun,stability
 things,58,noun,
 shape,58,noun,fit
 reason,58,noun,
 length,58,noun,fit
 return,58,noun,
-heels,57,noun,
+heels,57,noun,cushioning
 plenty,56,noun,
 house,56,noun,
 person,54,noun,
-lace,54,noun,
+lace,54,noun,appearance
 line,54,noun,
 complaint,53,noun,
 life,53,noun,
@@ -175,12 +175,12 @@ delivery,45,noun,
 school,45,noun,
 sale,45,noun,price
 glove,44,noun,
-sides,44,noun,
+sides,44,noun,appearance
 roomy,44,noun,fit
-ball,44,noun,
+ball,44,noun,stability
 dirt,43,noun,
 choice,43,noun,
-looking,42,noun,
+looking,42,noun,appearance
 service,41,noun,
 treadmill,41,noun,
 rocks,41,noun,
@@ -221,7 +221,7 @@ trail shoe,26,phrase,
 walking shoe,25,phrase,
 shin splints,22,phrase,cushioning
 toe room,22,phrase,fit
-shoe laces,21,phrase,
+shoe laces,21,phrase,appearance
 gym shoes,21,phrase,
 arch support,21,phrase,cushioning
 tennis shoe,20,phrase,
@@ -242,13 +242,13 @@ knee pain,13,phrase,cushioning
 hour shifts,13,phrase,durability
 trail shoes,13,phrase,durability
 quality shoes,13,phrase,
-size shoes,12,phrase,
+size shoes,12,phrase,fit
 christmas gift,12,phrase,
 memory foam,12,phrase,cushioning
 good shoe,12,phrase,
 ankle support,12,phrase,stability
-size shoe,11,phrase,
-women size,11,phrase,
+size shoe,11,phrase,fit 
+women size,11,phrase,fit
 salomon shoes,11,phrase,
 balance shoes,11,phrase,stability
 men shoes,11,phrase,
@@ -257,9 +257,9 @@ nike shoes,10,phrase,
 nice shoe,10,phrase,
 tough mudder,10,phrase,durability
 heel pain,10,phrase,cushioning
-color options,10,phrase,
+color options,10,phrase,appearance
 workout shoe,10,phrase,durability
-color scheme,10,phrase,
+color scheme,10,phrase,appearance
 gel kayano,10,phrase,
 hiking shoe,10,phrase,durability
 couple weeks,10,phrase,
@@ -276,18 +276,18 @@ heel cup,9,phrase,fit
 trail runner,9,phrase,durability
 brooks ghost,9,phrase,
 shoe horn,9,phrase,fit
-velcro strap,9,phrase,
+velcro strap,9,phrase,appearance
 hiking boots,9,phrase,durability
 women shoes,8,phrase,
 customer service,8,phrase,
 bit snug,8,phrase,fit
 trail running shoes,8,phrase,durability
 price tag,8,phrase,price
-shoe strings,8,phrase,
+shoe strings,8,phrase,appearance
 adidas sneakers,8,phrase,
 couple months,8,phrase,
 wiggle room,8,phrase,fit
-order size,8,phrase,
+order size,8,phrase,fit
 asics shoe,8,phrase,
 great product,8,phrase,
 wave rider,8,phrase,
@@ -316,7 +316,7 @@ big,392,adjective,fit
 TRUE,286,adjective,
 different,276,adjective,
 happy,275,adjective,
-cute,273,adjective,
+cute,273,adjective,appearance
 lightweight,264,adjective,weight
 better,259,adjective,
 long,255,adjective,fit
@@ -356,12 +356,12 @@ wrong,111,adjective,
 extra,106,adjective,
 wider,105,adjective,fit
 soft,104,adjective,fit
-stylish,102,adjective,
-casual,101,adjective,
-athletic,100,adjective,
-cool,99,adjective,
+stylish,102,adjective,appearance
+casual,101,adjective,appearance
+athletic,100,adjective,appearance
+cool,99,adjective,appearance
 able,94,adjective,
-poor,94,adjective,
+poor,94,adjective,appearance
 heavy,88,adjective,weight
 regular,85,adjective,
 sole,83,adjective,cushioning
@@ -369,10 +369,10 @@ breathable,79,adjective,fit
 everyday,78,adjective,durability
 thin,76,adjective,cushioning
 daily,75,adjective,durability
-white,75,adjective,
+white,75,adjective,appearance
 glad,73,adjective,
 left,71,adjective,
-beautiful,71,adjective,
+beautiful,71,adjective,appearance
 low,71,adjective,fit
 pleased,71,adjective,
 usual,68,adjective,
@@ -381,9 +381,9 @@ wet,65,adjective,stability
 fast,64,adjective,durability
 fantastic,64,adjective,
 expensive,63,adjective,price
-bright,60,adjective,
+bright,60,adjective,appearance
 quick,58,adjective,
-blue,57,adjective,
+blue,57,adjective,appearance
 neutral,56,adjective,
 wonderful,56,adjective,
 satisfied,55,adjective,
