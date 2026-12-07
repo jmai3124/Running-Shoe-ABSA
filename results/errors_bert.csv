@@ -1,38 +1,38 @@
 label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
-3,So comfortable and fit so well.,cushioning,fit,positive,positive,
-4,The heel design is good.,stability,appearance,positive,positive,
-11,We have had other brands a few times and the soles in those seems to wear down in less then a month.,durability,cushioning,negative,negative,
-12,I feel as though I'm walking in my Vans that have little cushion or arch support.,stability,cushioning,negative,negative,
-17,"I also enjoy the sock like feel with the tongue, heel and ankle set up.",fit,stability,positive,positive,
-19,"Everyone says these have great support, but after running in 1012s, I must say these feel awfully mushy.",stability,cushioning,negative,negative,
+3,So comfortable and fit so well.,cushioning,fit,positive,positive,my label debatable
+4,The heel design is good.,stability,appearance,positive,positive,my label debatable
+11,We have had other brands a few times and the soles in those seems to wear down in less then a month.,durability,cushioning,negative,negative,my label debatable
+12,I feel as though I'm walking in my Vans that have little cushion or arch support.,stability,cushioning,negative,negative,my label debatable
+17,"I also enjoy the sock like feel with the tongue, heel and ankle set up.",fit,stability,positive,positive,my label debatable
+19,"Everyone says these have great support, but after running in 1012s, I must say these feel awfully mushy.",stability,cushioning,negative,negative,my label debatable
 21,I suggest ordering a half size down,fit,fit,negative,positive,
 23,They are comfortable and seem to be durable so far.,durability,cushioning,positive,positive,
-26,"I thought that was a bit much, but figured with that recommendation I should go with a lower size and not my sneaker size.",fit,fit,negative,positive,
+26,"I thought that was a bit much, but figured with that recommendation I should go with a lower size and not my sneaker size.",fit,fit,negative,positive,sarcasm
 29,Would like an even exchange for my correct size.,fit,fit,negative,positive,
-30,"The toebox was nice and wide, which is what I was looking for.",fit,appearance,positive,positive,
+30,"The toebox was nice and wide, which is what I was looking for.",fit,appearance,positive,positive,my label debatable
 35,"I give it 4 stars because it isn't as wide as older style hikers, and that is really what I was hoping for.",fit,fit,negative,positive,
-36,Very comfortable and gives good support,stability,cushioning,positive,positive,
-38,walking on air.,cushioning,durability,positive,positive,
+36,Very comfortable and gives good support,stability,cushioning,positive,positive,my label debatable
+38,walking on air.,cushioning,durability,positive,positive,no keyword
 39,"These shoes ran a bit small, though I was .... These shoes ran a bit small, though I was able to remedy it somewhat by wearing a thinner sock.",fit,fit,negative,positive,
-43,Too flimsy.,durability,fit,negative,negative,
+43,Too flimsy.,durability,fit,negative,negative,no keyword
 46,"Color is amazing, but not at the expense of foot stability.",stability,appearance,negative,positive,
-52,Theyre uncomfortable.,cushioning,fit,negative,negative,
-53,"One shoe feels a little more cushioned inside than the other and outside of shoe is already wearing out, color is worn off on the toes.",cushioning,fit,negative,negative,
-54,Also the shoe showed up with the threading on the shoe lip frayed.,durability,fit,negative,negative,
-58,I was a little worried at 1st because they were so expensive.,price,fit,positive,positive,
+52,Theyre uncomfortable.,cushioning,fit,negative,negative,my label debatable
+53,"One shoe feels a little more cushioned inside than the other and outside of shoe is already wearing out, color is worn off on the toes.",cushioning,fit,negative,negative,my label debatable
+54,Also the shoe showed up with the threading on the shoe lip frayed.,durability,fit,negative,negative,my label debatable
+58,I was a little worried at 1st because they were so expensive.,price,fit,positive,positive,my label debatable
 60,"Normally wear size 10 Kinvara3 which have been brilliant, bought Intuition size 10.5 Same length but surprisingly they are narrower than the Kinvara and put more pressure on my big toe joint.",fit,fit,negative,positive,
-64,Very comfortable great product for the value.,price,cushioning,positive,positive,
-69,The Zero drop takes off SO MUCH pressure on my knees and allows me to perform lower body movements correctly and with proper form.,stability,fit,positive,positive,
+64,Very comfortable great product for the value.,price,cushioning,positive,positive,my label debatable
+69,The Zero drop takes off SO MUCH pressure on my knees and allows me to perform lower body movements correctly and with proper form.,stability,fit,positive,positive,my label debatable
 73,"Almost a perfect running shoe, if it wasn't for the protruding rubber heal support which rubs against ankles causing blisters.",stability,stability,positive,negative,
 75,So light don‚Äôt feel like I had shoes on,weight,cushioning,positive,positive,
 76,"They end all pronation problems, compared to any other shoes that ‚Äúclaim‚Äù to solve pronation problems.",stability,fit,positive,negative,
-77,Very lightweight and comfy shoes that are true to size and easy on my flat feet,weight,fit,positive,positive,
-79,"Not only are these the coolest looking running shoes, in a sea of gray, black, and white shoes, but they feel great!",appearance,cushioning,positive,positive,
-83,If you have a pronation problem these shoes are worth the price.,stability,price,positive,positive,
-89,The support is good and I am able to stand for long periods of time without discomfort.,stability,fit,positive,positive,
-94,Stylish and Comfortable.,appearance,cushioning,positive,positive,
-96,Shoe strings are about 12‚Äù too long,appearance,fit,negative,negative,
-97,Good luck finding the correct shoe size.,fit,fit,negative,positive,
+77,Very lightweight and comfy shoes that are true to size and easy on my flat feet,weight,fit,positive,positive,my label debatable
+79,"Not only are these the coolest looking running shoes, in a sea of gray, black, and white shoes, but they feel great!",appearance,cushioning,positive,positive,my label debatable
+83,If you have a pronation problem these shoes are worth the price.,stability,price,positive,positive,my label debatable
+89,The support is good and I am able to stand for long periods of time without discomfort.,stability,fit,positive,positive,my label debatable
+94,Stylish and Comfortable.,appearance,cushioning,positive,positive,no keyword
+96,Shoe strings are about 12‚Äù too long,appearance,fit,negative,negative,my label debatable
+97,Good luck finding the correct shoe size.,fit,fit,negative,positive,sarcasm
 101,I loved the cushioning but I have way less discomfort in the Stealth which has zero cushioning than in the Altra.,cushioning,cushioning,positive,negative,
 102,"Not length, it was actually fine- but I needed extra space up from the ground over my toenails.",fit,fit,negative,positive,
 104,They may also begin to wear down from the inside around the big toe if you don't keep your toenails trimmed.,durability,fit,negative,negative,
@@ -42,19 +42,19 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 110,Wonderfully comfortable trail shoes for messy conditions.,durability,cushioning,positive,positive,
 112,I realized there's like zero tread on them... so be cautious... especially if your in an area where the sidewalks might be mildew prone.,durability,fit,negative,negative,
 113,"I have arthritis and had two right knee surgeries, very comfy, like walking on a cloud.",cushioning,fit,positive,positive,
-116,my feet pain was intolerable.,fit,cushioning,negative,negative,
+116,my feet pain was intolerable.,fit,cushioning,negative,negative,sarcasm
 122,They offer the right amount of support without the heavy feel of some other competing shoes.,stability,cushioning,positive,positive,
 128,"The problem is something within the heel, so can't really repair by yourself without fully taking apart the shoe.",stability,fit,negative,negative,
-136,"I would not use this as an actual running shoe, but it is good for my spin class, walking, and other light work outs.",durability,weight,positive,positive,
+136,"I would not use this as an actual running shoe, but it is good for my spin class, walking, and other light work outs.",durability,weight,positive,positive,sarcasm
 137,very good quality and very comfortable.,durability,cushioning,positive,positive,
 146,It was as if I were walking on the pavement without shoes.,cushioning,durability,negative,negative,
 150,The roll from heel to toe is great as I hit the trails.,stability,fit,positive,positive,
 155,They gorgeous and s√∫per confortable.,cushioning,fit,positive,positive,
 157,"The only thing was the laces kept coming untied, so I had do a double knot.",durability,appearance,negative,positive,
-158,SUPER comfy.,cushioning,fit,positive,positive,
-161,These shoes are not worth $10.00,price,durability,negative,negative,
+158,SUPER comfy.,cushioning,fit,positive,positive,no keyword
+161,These shoes are not worth $10.00,price,durability,negative,negative,misleading keyword
 164,"With pretty bad bunions on both feet, I have been experiencing pain from my other two pairs of workout shoes, so I selected these shoes based on other reviews that mentioned the wide toe box.",stability,fit,positive,negative,
-167,I have worn stilettos that are more comfortable.,cushioning,cushioning,negative,positive,
+167,I have worn stilettos that are more comfortable.,cushioning,cushioning,negative,positive,misleading keyword
 168,Does not last long.. I received these sneakers on October 29th and by December the stitching was frayed and is coming apart.,durability,fit,negative,negative,
 170,They have durable soles with good traction for a variety of terrain.,durability,cushioning,positive,positive,
 171,"I found them to be nearly a full size off, or, at least I'm hoping that's why they feel so cramped.",fit,cushioning,negative,negative,
@@ -63,17 +63,17 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 177,They are comfy and fashionable.,cushioning,fit,positive,positive,
 179,Laces come untied more than other shoes I wear.,durability,appearance,negative,negative,
 181,I know a lot of things we buy in the US are made in China but to have Chinese writing on the outside of the shoe is a little much.,appearance,fit,negative,positive,
-182,This shoe is actually like a rocker shoe- your toes and heel cannot hit the ground at the same time.,stability,fit,negative,negative,
+182,This shoe is actually like a rocker shoe- your toes and heel cannot hit the ground at the same time.,stability,fit,negative,negative, 
 183,My girl thinks she flies a little faster in these.,stability,fit,positive,positive,
 190,l do not recommend these to anyone thats wants a comfortable pair of shoes,fit,cushioning,negative,negative,
-191,Poor craftsmanship.,durability,appearance,negative,negative,
-195,I wish they were in my size.,fit,fit,negative,positive,
+191,Poor craftsmanship.,durability,appearance,negative,negative,no keyword
+195,I wish they were in my size.,fit,fit,negative,positive,misleading keyword
 196,I can't even walk 2 miles without my feet getting covered in blisters.,cushioning,fit,negative,negative,
 198,I am so thankful that the shoe hasn't changed much since the Ride 2 although it does seem like the Ride 7 has undergone a complete overhaul although I shouldn't have to worry about that for another 700 miles or so.,durability,cushioning,positive,positive,
 199,"A bit loud on the colors, brighter than expected!",appearance,appearance,negative,positive,
 203,"Comfy and beautiful ‚ù£Ô∏è. They are super light, good fit and the design is AMAZING, very Bostonian details.",appearance,fit,positive,positive,
-206,They slip off a little too easy.,fit,fit,negative,positive,
-207,"The fit was a little tight for the size, too.",fit,fit,negative,positive,
+206,They slip off a little too easy.,fit,fit,negative,positive,misleading keyword
+207,"The fit was a little tight for the size, too.",fit,fit,negative,positive,misleading keyword
 210,"Fits as expected, high arch.",stability,cushioning,positive,positive,
 212,"Great fit, feel and they're fabulous!.",fit,cushioning,positive,positive,
 213,Flexible when walking.,cushioning,fit,positive,positive,
@@ -89,12 +89,12 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 238,"These are running shoes for women, not basketball shoes for men.",durability,stability,negative,negative,
 242,I needed a size and a half larger to run in them but they are comfortable for walking around during the day.,fit,cushioning,negative,positive,
 244,"Aesthetic note: be aware that the colors are SUPER bright and, when combined with the wide toe-box, can remind you of clown shoes or bowling shoes.",appearance,fit,negative,positive,
-249,The first time I took these bad boys out on the road I noticed a little rubbing against my outside ankle on my left foot so I was a little concerned to say the least.,stability,stability,negative,positive,
-251,"They are really firm, slick on roads and sidewalks, and eat socks like it hasn‚Äôt been fed for days.",cushioning,durability,negative,positive,
+249,The first time I took these bad boys out on the road I noticed a little rubbing against my outside ankle on my left foot so I was a little concerned to say the least.,stability,stability,negative,positive,misleading keyword
+251,"They are really firm, slick on roads and sidewalks, and eat socks like it hasn‚Äôt been fed for days.",cushioning,durability,negative,positive,misleading keyword
 255,Good arch support and lightweight.,stability,cushioning,positive,positive,
 257,Only complaint is that sand and dirt get through the mesh upper part of the shoe.,durability,appearance,negative,positive,
 258,"I received this today and it's not only trendy fashionable, but also comfy and cushy at the same time.",cushioning,fit,positive,positive,
-259,"So I ordered and returned 3 pairs of shoes (Stride Rite, Saucony) before we found these, which were finally as wide as they were advertised to be.",fit,fit,positive,negative,
+259,"So I ordered and returned 3 pairs of shoes (Stride Rite, Saucony) before we found these, which were finally as wide as they were advertised to be.",fit,fit,positive,negative,misleading keyword
 263,They are absolutely comfortable.,fit,cushioning,positive,positive,
 266,Just love the color and the comfort of this shoe.,appearance,cushioning,positive,positive,
 267,"If you want to charge me $43, I want a long time out of it.",price,fit,negative,negative,
@@ -105,30 +105,30 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 288,I have a gut feeling these will not hold up for the long haul.,durability,fit,negative,negative,
 291,They turn your feet oddly so that it feels like you‚Äôre walking on the inner parts of your feet.,stability,fit,negative,negative,
 295,It is comfortable and fits well.,fit,cushioning,positive,positive,
-298,A little snug on the top but not too bad.,fit,fit,negative,positive,
+298,A little snug on the top but not too bad.,fit,fit,negative,positive,misleading keyword
 299,"this item is not only beautiful, but it fits great.",appearance,fit,positive,positive,
 301,"The heavy tread soles are a nice contrasting red, and offer quite a bit of traction.",stability,cushioning,positive,positive,
 304,"I will wear as casual walking, work casual day and light running.",durability,weight,positive,positive,
-310,"If the shoe fits, wear it, but doesn't fit me unfortunately.. I usually wear a size 11 wide, and frequently wind up purchasing shoes that are a half to a full size bigger so that they fit well enough to wear.",fit,fit,negative,positive,
+310,"If the shoe fits, wear it, but doesn't fit me unfortunately.. I usually wear a size 11 wide, and frequently wind up purchasing shoes that are a half to a full size bigger so that they fit well enough to wear.",fit,fit,negative,positive,misleading keyword
 318,"However, the opening around the ankle is very stiff and dug into both ankles.",cushioning,stability,negative,negative,
 327,"Comfortable, great looking shoe, work on my feet 12 hours a day, did not last 1 month.",durability,cushioning,negative,negative,
 331,"Great shoe.. Great shoe... very stylish, light, and comfortable.",weight,cushioning,positive,positive,
 333,The shoes are stiff.,cushioning,fit,negative,negative,
 337,Perfect for kids that need arch support.,stability,cushioning,positive,positive,
-343,Plastic Feel.,durability,cushioning,negative,negative,
+343,Plastic Feel.,durability,cushioning,negative,negative,no keyword
 344,The support could be a little better.,stability,fit,negative,positive,
 346,They didn't last long.,durability,fit,negative,negative,
 348,They saved my life during the years before and right after my double knee replacement.,cushioning,stability,positive,positive,
-350,"However, I already knew my size because I've been buying these shoes for a while now.",fit,fit,positive,negative,
-352,Insoles deteriorating.,durability,cushioning,negative,negative,
-353,Big waste of money!,price,fit,negative,negative,
-355,Shoes fit and were here fast.. Shoes fit and were here fast.,fit,fit,positive,negative,
+350,"However, I already knew my size because I've been buying these shoes for a while now.",fit,fit,positive,negative,misleading keyword
+352,Insoles deteriorating.,durability,cushioning,negative,negative,no keyword
+353,Big waste of money!,price,fit,negative,negative,no keyword
+355,Shoes fit and were here fast.. Shoes fit and were here fast.,fit,fit,positive,negative,misleading keyword
 356,No particularly strong arch support.,stability,cushioning,negative,negative,
-359,"They seem to have a TINY bit narrower toe box than my other Noosa TRI 13s, but just as comfy.",fit,fit,negative,positive,
+359,"They seem to have a TINY bit narrower toe box than my other Noosa TRI 13s, but just as comfy.",fit,fit,negative,positive,misleading keyword
 361,"The price was so amazing that I thought if I don't run in them (no way can I run in flippers), then they'd be a cool looking walking shoe...but I can't even walk naturally in these.",fit,appearance,negative,negative,
 363,Tried to run anyways and got blisters on my ankles...they got banged up pretty good!,cushioning,fit,negative,negative,
 365,Up side is the design color and the way they feel on the sole of my feet.,appearance,cushioning,positive,negative,
-366,A little tight for my wide feet.,fit,fit,negative,positive,
+366,A little tight for my wide feet.,fit,fit,negative,positive,misleading keyword
 367,Comfortable good price.,price,cushioning,positive,positive,
 372,I will lace it up to my liking and they will work well.,fit,appearance,positive,positive,
 374,"Not bad, but could be better.. I think I need to get some socks because they feel a bit loose in the front.",fit,cushioning,negative,positive,
@@ -155,17 +155,17 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 431,"The previous model sneaker far surpassed the newer version in comfort, fit, and design.",cushioning,fit,negative,negative,
 432,I've had them for over a month now and look brand new.,durability,appearance,positive,positive,
 434,No support and fits at least 1/2 size too small.,stability,fit,negative,negative,
-436,Cute shoe.,appearance,appearance,positive,negative,
+436,Cute shoe.,appearance,appearance,positive,negative,no keyword
 439,"Comfy, but not a running shoe.",cushioning,fit,positive,negative,
 440,I'd recommend buying a half size bigger.,fit,fit,negative,positive,
 444,They have a nice design to them and I think they‚Äôre comfortable,appearance,cushioning,positive,positive,
 445,Hole ripped after not even a week of ONLY gym training DO NOT BUY Before they ripped I was decently happy with the vivobarefoot shoes.,durability,weight,negative,negative,
 446,Sole of shoe felt good Cons 1.,cushioning,cushioning,positive,negative,
 447,I haven't even been able to use them for walking around in.,cushioning,fit,negative,negative,
-448,"The third day, the pressure began going away and now he says they're comfortable all day long.",cushioning,cushioning,positive,negative,
+448,"The third day, the pressure began going away and now he says they're comfortable all day long.",cushioning,cushioning,positive,negative,misleading keyword
 449,I am on my feet all day everyday sometimes up to 16 hours straight and these sneakers hold up incredibly well.,stability,durability,positive,positive,
 450,Very uncomfortable.,cushioning,fit,negative,negative,
-453,These are 10's they fit like real shoes and not athletic shoes.,fit,fit,positive,negative,
+453,These are 10's they fit like real shoes and not athletic shoes.,fit,fit,positive,negative,misleading keyword
 455,They are east to clean and I had compliments on them.,durability,appearance,positive,positive,
 467,Fabric too soft causing shoes not to conform to feet....,durability,appearance,negative,negative,
 469,The comfort and support is superior.,stability,cushioning,positive,positive,
@@ -177,27 +177,27 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 485,"I wear them nearly every day for a roughly four mile walk with my dogs, and unless I have swapped them out for my snow boots, they are on my feet in all types of weather.",cushioning,durability,positive,positive,
 486,"I have a wide foot that measures about 11.2"" so I try to buy at least 11.5 sizes shoes but a lot of the chinese shoes seem to require size 12 due to my wide foot maybe.",fit,fit,negative,positive,
 490,"This is the only Asics shoe, out of many many that I have purchased over the last 30 years, that has changed how I walk, and for the worse.",stability,durability,negative,negative,
-492,"Great shoe, could be better on durability.",durability,durability,negative,positive,
+492,"Great shoe, could be better on durability.",durability,durability,negative,positive,misleading keyword
 498,Just look up how to tie shoelaces online and you will find some excellent resources and it was a great way to relieve discomfort and save a lot of my shoes!,stability,appearance,positive,positive,
 501,Loved them anyway until for the handful of time I got to wear them UNTIL‚Ä¶ the air cushion on the sole of one of the shoes popped!!,durability,cushioning,negative,negative,
-502,I wish they made them in a more plain color is all I can say.,appearance,appearance,negative,positive,
+502,I wish they made them in a more plain color is all I can say.,appearance,appearance,negative,positive,misleading keyword
 504,didn't like the fit...... the material buckled and did not fit smoothly,durability,fit,negative,negative,
-510,The fit was fine.,fit,fit,positive,negative,
+510,The fit was fine.,fit,fit,positive,negative,misleading keyword
 513,"I have used them for both normal wear and running in, and have been impressed with them in both areas.",durability,fit,positive,positive,
 515,"Not only are these super cute, they‚Äôre super comfy!",appearance,fit,positive,positive,
 516,"They have a decent capacity to stay dry so long as it's not pouring out, and perform better than I expected on wet grass.",durability,fit,positive,positive,
-517,"My feet are narrow, so that was not unexpected.",fit,fit,negative,positive,
+517,"My feet are narrow, so that was not unexpected.",fit,fit,negative,positive,misleading keyword
 518,"Stiff plastic on toe is a drawback, but otherwise awesomely cushioned zero-drop shoe.",stability,fit,positive,positive,
 520,I exchanged for a 9.5 and they‚Äôre much more comfortable but almost too big.,fit,cushioning,negative,positive,
 523,"I have a duck foot (narrow heel, wide toe area) and my toes love all the room - thanks ALTA!!",stability,fit,positive,positive,
 524,The other thing that seems a little off was that the tread on the bottom was both very long and narrow compared to the width of the shoe itself.,stability,fit,negative,negative,
-525,Meh.. Cute shoes.,appearance,appearance,positive,negative,
+525,Meh.. Cute shoes.,appearance,appearance,positive,negative,no keyword
 526,Good for a little bit but wear far too quickly.,durability,fit,negative,positive,
 529,Order up a full size.,fit,fit,negative,positive,
 530,The shoes are a little cheaper than most UA shoes Inhave purchased in the past.,price,fit,positive,positive,
 532,I recommend buying Reebok products as their width and sizing is consistently of higher quality.,durability,fit,positive,positive,
 536,"I like this shoe, and will continue to use them, but if you are deciding between this and the Torin I would go for the later, unless the new 3.0 is missing the toe rubber.",durability,fit,negative,positive,
-538,"Frankly it feels a bit ""snug"" to me but I decided to keep the shoes because I knew that a 10 would be too large and am hoping that with wearing, the 9-1/2 will loosen up a bit.",fit,fit,negative,positive,
+538,"Frankly it feels a bit ""snug"" to me but I decided to keep the shoes because I knew that a 10 would be too large and am hoping that with wearing, the 9-1/2 will loosen up a bit.",fit,fit,negative,positive,misleading keyword
 539,I have 4 stars because of one small detail ( As seen in the video) when walking and your foot presses forward there is a crease that pops in with the movement of your feet.,durability,fit,negative,negative,
 547,"No break in time, beautiful arch support, great traction.",stability,cushioning,positive,positive,
 549,I've had multiple bones broken in both my feet.,cushioning,durability,negative,negative,
@@ -209,10 +209,10 @@ label_id,sentence,aspect,pred_aspect,sentiment,pred_sentiment,error_type
 560,"I then decided to wear these to Disneyland and HOLY HECK, NOOOOOOO.",cushioning,appearance,negative,negative,
 568,Absolutely no arch support.,stability,cushioning,negative,negative,
 575,"I also bike to work most days, which is just under 15 miles round trip, and my feet and toes are happy in these shoes.",cushioning,fit,positive,positive,
-585,I wish they fit.,fit,fit,negative,positive,
+585,I wish they fit.,fit,fit,negative,positive,misleading keyword
 588,"As far as the fit, they do run a little small.",fit,fit,negative,positive,
-591,will not last 4.,durability,fit,negative,negative,
-592,"I was so happy with this purchase when I first got them, they fit and looked great.",fit,fit,positive,negative,
+591,will not last 4.,durability,fit,negative,negative,no keyword
+592,"I was so happy with this purchase when I first got them, they fit and looked great.",fit,fit,positive,negative,misleading keyword
 595,They are really comfortable.,fit,cushioning,positive,positive,
 597,"Colourful shoes, great arch support for me with my high arches.",stability,cushioning,positive,positive,
 599,"I have very high arches, and my toes are very wide, and this shoe fit me well.",stability,fit,positive,positive,
