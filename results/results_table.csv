@@ -1,0 +1,5 @@
+,Aspect accuracy,Aspect macro-F1,Sentiment accuracy,Sentiment macro-F1
+Majority baseline,0.297,0.065,0.537,0.35
+Lexicon,0.604,0.589,0.642,0.575
+TF-IDF + LR,0.617,0.608,0.819,0.813
+DistilBERT,0.604,0.568,0.841,0.839

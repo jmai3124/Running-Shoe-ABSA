@@ -1,0 +1,187 @@
+word,count,type,aspect
+size,1791.0,noun,fit
+support,1030.0,noun,stability
+price,755.0,noun,price
+fit,643.0,noun,fit
+color,543.0,noun,appearance
+toe,515.0,noun,fit
+quality,512.0,noun,durability
+box,411.0,noun,fit
+comfort,339.0,noun,cushioning
+weight,308.0,noun,weight
+heel,301.0,noun,fit
+colors,278.0,noun,appearance
+style,276.0,noun,appearance
+pain,269.0,noun,cushioning
+toes,241.0,noun,fit
+laces,240.0,noun,appearance
+sole,220.0,noun,cushioning
+cushion,215.0,noun,cushioning
+trail,214.0,noun,durability
+width,211.0,noun,fit
+money,201.0,noun,price
+cushioning,165.0,noun,cushioning
+arch,161.0,noun,stability
+model,158.0,noun,appearance
+soles,157.0,noun,cushioning
+purchase,150.0,noun,price
+material,138.0,noun,appearance
+room,137.0,noun,fit
+look,132.0,noun,appearance
+design,132.0,noun,appearance
+ankle,127.0,noun,stability
+light,123.0,noun,weight
+area,112.0,noun,fit
+compliments,112.0,noun,appearance
+value,108.0,noun,price
+tongue,107.0,noun,fit
+fits,106.0,noun,fit
+insoles,93.0,noun,cushioning
+sizes,89.0,noun,fit
+stability,87.0,noun,stability
+insole,86.0,noun,cushioning
+snug,85.0,noun,fit
+arches,84.0,noun,cushioning
+traction,78.0,noun,grip
+trails,78.0,noun,durability
+tread,77.0,noun,durability
+fasciitis,71.0,noun,cushioning
+padding,70.0,noun,cushioning
+training,70.0,noun,weight
+mesh,68.0,noun,appearance
+fabric,67.0,noun,appearance
+grip,67.0,noun,grip
+blisters,66.0,noun,fit
+feel,66.0,noun,cushioning
+water,66.0,noun,durability
+holes,65.0,noun,durability
+road,64.0,noun,durability
+sizing,64.0,noun,fit
+foam,63.0,noun,cushioning
+heel drop,63.0,phrase,stability
+durability,62.0,noun,durability
+inserts,62.0,noun,cushioning
+plantar,59.0,noun,stability
+shape,58.0,noun,fit
+length,58.0,noun,fit
+heels,57.0,noun,cushioning
+lace,54.0,noun,appearance
+sale,45.0,noun,price
+sides,44.0,noun,appearance
+roomy,44.0,noun,fit
+ball,44.0,noun,stability
+looking,42.0,noun,appearance
+cloud,38.0,noun,cushioning
+cost,38.0,noun,price
+hole,38.0,noun,durability
+lightweight,37.0,noun,weight
+toe box,208.0,phrase,fit
+half size,86.0,phrase,fit
+toe area,43.0,phrase,fit
+plantar fasciitis,39.0,phrase,cushioning
+foot pain,34.0,phrase,cushioning
+shoe size,32.0,phrase,fit
+shin splints,22.0,phrase,cushioning
+toe room,22.0,phrase,fit
+shoe laces,21.0,phrase,appearance
+arch support,21.0,phrase,cushioning
+hiking shoes,19.0,phrase,durability
+half marathon,17.0,phrase,durability
+price point,17.0,phrase,price
+knee pain,13.0,phrase,cushioning
+hour shifts,13.0,phrase,durability
+trail shoes,13.0,phrase,durability
+size shoes,12.0,phrase,fit
+memory foam,12.0,phrase,cushioning
+ankle support,12.0,phrase,stability
+size shoe,11.0,phrase,fit
+women size,11.0,phrase,fit
+balance shoes,11.0,phrase,stability
+tough mudder,10.0,phrase,durability
+heel pain,10.0,phrase,cushioning
+color options,10.0,phrase,appearance
+color scheme,10.0,phrase,appearance
+hiking shoe,10.0,phrase,durability
+heel area,9.0,phrase,fit
+foot problems,9.0,phrase,cushioning
+great fit,9.0,phrase,fit
+trail runners,9.0,phrase,durability
+weight lifting,9.0,phrase,durability
+foot issues,9.0,phrase,cushioning
+barefoot shoes,9.0,phrase,fit
+heel cup,9.0,phrase,fit
+trail runner,9.0,phrase,durability
+shoe horn,9.0,phrase,fit
+velcro strap,9.0,phrase,appearance
+hiking boots,9.0,phrase,durability
+bit snug,8.0,phrase,fit
+trail running shoes,8.0,phrase,durability
+price tag,8.0,phrase,price
+shoe strings,8.0,phrase,appearance
+wiggle room,8.0,phrase,fit
+order size,8.0,phrase,fit
+feet problems,8.0,phrase,cushioning
+weight shoes,7.0,phrase,stability
+perfect fit,7.0,phrase,fit
+shoe box,7.0,phrase,fit
+work shoe,7.0,phrase,durability
+arch supports,7.0,phrase,cushioning
+great value,7.0,phrase,price
+heel support,7.0,phrase,cushioning
+comfortable,3018.0,adjective,cushioning
+wide,625.0,adjective,fit
+small,623.0,adjective,fit
+little,615.0,adjective,fit
+light,584.0,adjective,weight
+fit,533.0,adjective,fit
+narrow,407.0,adjective,fit
+big,392.0,adjective,fit
+cute,273.0,adjective,appearance
+lightweight,264.0,adjective,weight
+long,255.0,adjective,fit
+tight,242.0,adjective,fit
+arch,234.0,adjective,cushioning
+high,220.0,adjective,fit
+comfy,220.0,adjective,fit
+larger,200.0,adjective,fit
+hard,177.0,adjective,cushioning
+smaller,156.0,adjective,fit
+durable,155.0,adjective,durability
+supportive,145.0,adjective,stability
+large,136.0,adjective,fit
+uncomfortable,136.0,adjective,fit
+flat,135.0,adjective,fit
+bigger,129.0,adjective,fit
+short,115.0,adjective,fit
+cheap,114.0,adjective,price
+wider,105.0,adjective,fit
+soft,104.0,adjective,fit
+stylish,102.0,adjective,appearance
+casual,101.0,adjective,appearance
+athletic,100.0,adjective,appearance
+cool,99.0,adjective,appearance
+poor,94.0,adjective,appearance
+heavy,88.0,adjective,weight
+sole,83.0,adjective,cushioning
+breathable,79.0,adjective,fit
+thin,76.0,adjective,cushioning
+white,75.0,adjective,appearance
+beautiful,71.0,adjective,appearance
+low,71.0,adjective,fit
+wet,65.0,adjective,durability
+expensive,63.0,adjective,price
+bright,60.0,adjective,appearance
+blue,57.0,adjective,appearance
+sturdy,55.0,adjective,stability
+thick,51.0,adjective,cushioning
+huge,50.0,adjective,fit
+stiff,50.0,adjective,fit
+fitting,50.0,adjective,fit
+loose,48.0,adjective,fit
+wore out,,added,durability
+fell apart,,added,durability
+break in,,added,fit
+wore out,,added,durability
+wear out,,added,durability
+broke,,added,durability
+broken,,added,durability

@@ -7,3 +7,5 @@ torch
 langdetect
 matplotlib
 jupyter
+nltk
+accelerate
